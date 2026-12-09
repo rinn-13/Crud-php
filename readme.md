@@ -1,4 +1,4 @@
-# Source Code Playlist Full CRUD PHP MySQL Muba Teknologi
+# Source Code Playlist Full CRUD PHP MySQL
 Teknologi :
 - PHP 8.4.14
 - Bootstrap 4.*
